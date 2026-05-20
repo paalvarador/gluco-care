@@ -147,7 +147,7 @@ export default function LandingPage() {
             <hr className="border-slate-200 mb-8" />
 
             <h3 className="text-base font-bold text-slate-900 mb-4 uppercase tracking-wide">
-              Retención de Datos / Data Retention
+              Retención de Datos
             </h3>
 
             <p className="mb-4 font-semibold text-slate-700">

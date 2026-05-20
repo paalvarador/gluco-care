@@ -138,9 +138,59 @@ export default function LandingPage() {
               Los datos de salud se utilizan únicamente para generar las
               gráficas y reportes solicitados por el usuario.
             </p>
-            <p>
+            <p className="mb-8">
               Para solicitar la eliminación de sus datos, puede contactarnos a:{" "}
               <strong>paalvarador@gmail.com</strong>
+            </p>
+
+            {/* --- DATA RETENTION / RETENCIÓN DE DATOS --- */}
+            <hr className="border-slate-200 mb-8" />
+
+            <h3 className="text-base font-bold text-slate-900 mb-4 uppercase tracking-wide">
+              Retención de Datos / Data Retention
+            </h3>
+
+            <p className="mb-4 font-semibold text-slate-700">
+              ¿Durante cuánto tiempo conservamos tus datos?
+            </p>
+            <p className="mb-4">
+              Conservamos tus datos personales y de salud durante el tiempo que
+              mantengas tu cuenta activa en GlucoCare. Específicamente:
+            </p>
+            <ul className="list-disc list-outside ml-5 space-y-2 mb-4">
+              <li>
+                <strong>Datos de salud</strong> (registros de glucosa, presión
+                arterial): se conservan mientras la cuenta esté activa. Los
+                usuarios con plan gratuito pueden acceder a los últimos 30 días;
+                los usuarios con plan Basic tienen acceso a los últimos 30 días
+                de historial; los usuarios con plan Premium tienen acceso a
+                historial ilimitado. Los datos continúan almacenados en nuestros
+                servidores independientemente del plan.
+              </li>
+              <li>
+                <strong>Información de cuenta</strong> (nombre, correo
+                electrónico, rol): se conserva mientras la cuenta esté activa.
+              </li>
+              <li>
+                <strong>Citas médicas y medicamentos</strong>: se conservan
+                mientras la cuenta esté activa.
+              </li>
+              <li>
+                <strong>Registros de notificaciones</strong>: se eliminan
+                automáticamente a los 90 días.
+              </li>
+            </ul>
+            <p className="mb-4">
+              <strong>Eliminación de cuenta:</strong> Si decides eliminar tu
+              cuenta, todos tus datos personales y de salud serán eliminados de
+              nuestros servidores dentro de los 30 días siguientes a la
+              solicitud de eliminación. Puedes solicitar la eliminación de tu
+              cuenta contactándonos en:{" "}
+              <strong>paalvarador@gmail.com</strong>
+            </p>
+            <p>
+              Podemos conservar ciertos datos por períodos adicionales cuando
+              sea requerido por la ley aplicable.
             </p>
           </div>
         </div>
